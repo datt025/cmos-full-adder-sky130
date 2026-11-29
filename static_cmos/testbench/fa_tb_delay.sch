@@ -84,7 +84,6 @@ N 640 110 690 110 {lab=Cout}
 N 690 110 980 110 {lab=Cout}
 N 270 170 340 170 {lab=Cin}
 N 270 170 270 330 {lab=Cin}
-C {/home/dat02/projects/cmos-full-adder-sky130/schematic/fulladder.sym} 490 130 0 0 {name=x1}
 C {vsource.sym} 70 310 0 0 {name=V1 value=1.8 savecurrent=false}
 C {vsource.sym} 180 200 0 0 {name=VA value="PULSE 0 1.8 0 50p 50p 2n 4n" savecurrent=false}
 C {vsource.sym} 230 280 0 0 {name=VB value=1.8 savecurrent=false}
@@ -345,9 +344,9 @@ spiceprefix=X
 }
 C {gnd.sym} 1500 300 0 0 {name=l7 lab=GND}
 C {vdd.sym} 1490 -10 0 0 {name=l8 lab=VDD}
-C {code_shown.sym} 2050 220 0 0 {name=s1 only_toplevel=false value="
+C {code_shown.sym} 1850 30 0 0 {name=s1 only_toplevel=false value="
 .lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
-.include /home/dat02/projects/cmos-full-adder-sky130/layout/fulladder_pex.spice
+.include /home/dat02/projects/cmos-full-adder-sky130/static_cmos/layout/fulladder_pex.spice
 .control
 	tran 0.1p 10n
 	meas tran tpdr trig v(a) val=0.9 rise=1 targ v(sum) val=0.9 rise=1
@@ -357,3 +356,4 @@ C {code_shown.sym} 2050 220 0 0 {name=s1 only_toplevel=false value="
 .endc
 "}
 C {lab_pin.sym} 70 90 0 0 {name=p6 sig_type=std_logic lab=VDD}
+C {/home/dat02/projects/cmos-full-adder-sky130/static_cmos/schematic/fulladder.sym} 490 130 0 0 {name=x1}
