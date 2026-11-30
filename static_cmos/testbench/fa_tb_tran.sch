@@ -29,17 +29,17 @@ N 130 -390 130 -220 {lab=0}
 N 130 -160 130 -100 {lab=0}
 N 130 -220 130 -160 {lab=0}
 C {vsource.sym} 100 -190 0 0 {name=V1 value=1.8 savecurrent=false}
-C {vsource.sym} 210 -300 0 0 {name=VA value="PULSE(0 1.8 0 0.1n 0.1n 2n 4n)" savecurrent=false}
-C {vsource.sym} 260 -220 0 0 {name=VB value="PULSE(0 1.8 0 0.1n 0.1n 1n 2n)" savecurrent=false}
-C {vsource.sym} 300 -130 0 0 {name=VCin value="PULSE(0 1.8 0 0.1n 0.1n 4n 8n)" savecurrent=false}
+C {vsource.sym} 210 -300 0 0 {name=VA value="PULSE(0 1.8 0 20p 20p 2n 4n)" savecurrent=false}
+C {vsource.sym} 260 -220 0 0 {name=VB value="PULSE(0 1.8 0 20p 20p 1n 2n)" savecurrent=false}
+C {vsource.sym} 300 -130 0 0 {name=VCin value="PULSE(0 1.8 0 20p 20p 4n 8n)" savecurrent=false}
 C {gnd.sym} 100 -60 0 0 {name=l1 lab=0}
-C {code_shown.sym} 630 -220 0 0 {name=tran only_toplevel=false value="
+C {code_shown.sym} 510 -240 0 0 {name=tran only_toplevel=false value="
 .lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
-.include /home/dat02/projects/cmos-full-adder-sky130/layout/fulladder_pex.spice
-.tran 10p 16n
+.include  /home/dat02/projects/cmos-full-adder-sky130/static_cmos/layout/fulladder_pex.spice
 .control
-run
-plot v(Cin) v(A)+2 v(B)+4 v(Cout)+6 v(Sum)+8
+save v(a) v(b) v(cin) v(sum) v(cout)
+tran 10p 20n
+write fulladder_static.raw
 .endc
 "}
 C {opin.sym} 720 -390 0 0 {name=p1 lab=Cout

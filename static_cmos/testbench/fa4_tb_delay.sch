@@ -53,24 +53,25 @@ C {/home/dat02/projects/cmos-full-adder-sky130/static_cmos/schematic/fulladder.s
 C {vsource.sym} 60 -220 0 0 {name=VDD value=1.8 savecurrent=false}
 C {vdd.sym} 60 -250 0 0 {name=l1 lab=VDD}
 C {gnd.sym} 60 -190 0 0 {name=l2 lab=0}
-C {code_shown.sym} 800 -220 0 0 {name=tran only_toplevel=false value="
+C {code_shown.sym} 1290 -210 0 0 {name=tran only_toplevel=false value="
 .lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.include /home/dat02/projects/cmos-full-adder-sky130/static_cmos/layout/fulladder_4bit_pex.spice
 Va0  a0  0 0
-Va1  a1  0 0
-Va2  a2  0 0
-Va3  a3  0 0
+Va1  a1  0 1.8
+Va2  a2  0 1.8
+Va3  a3  0 1.8
 
 Vb0  b0  0 1.8
-Vb1  b1  0 1.8
-Vb2  b2  0 1.8
-Vb3  b3  0 1.8
+Vb1  b1  0 0
+Vb2  b2  0 0
+Vb3  b3  0 0
 
-Vcin cin 0 pulse(0 1.8 1n 100p 100p 4n 10n)
+Vcin cin 0 pulse(0 1.8 1n 50p 50p 2n 4n)
 
-.tran 0.1p 20n
+.tran 1p 20n
 
-.meas tran tplh_cin_cout trig v(cin) val=0.9 rise=1 targ v(cout) val=0.9 rise=1
-.meas tran tphl_cin_cout trig v(cin) val=0.9 fall=1 targ v(cout) val=0.9 fall=1
+.meas tran tpdr_cin_cout trig v(cin) val=0.9 rise=1 targ v(cout) val=0.9 rise=1
+.meas tran tpdf_cin_cout trig v(cin) val=0.9 fall=1 targ v(cout) val=0.9 fall=1
 "}
 C {opin.sym} 650 -250 0 0 {name=p16 lab=Sum0}
 C {opin.sym} 650 -120 0 0 {name=p10 lab=Sum1}
@@ -87,3 +88,33 @@ C {ipin.sym} 180 50 0 0 {name=p6 lab=A2}
 C {ipin.sym} 180 200 0 0 {name=p7 lab=B3}
 C {ipin.sym} 180 180 0 0 {name=p8 lab=A3}
 C {gnd.sym} 230 160 0 0 {name=l3 lab=0}
+C {capa.sym} 630 -220 0 0 {name=C1
+m=1
+value=10f
+footprint=1206
+device="ceramic capacitor"}
+C {gnd.sym} 630 -190 0 0 {name=l4 lab=0}
+C {capa.sym} 630 -90 0 0 {name=C2
+m=1
+value=10f
+footprint=1206
+device="ceramic capacitor"}
+C {gnd.sym} 630 -60 0 0 {name=l5 lab=0}
+C {capa.sym} 640 40 0 0 {name=C3
+m=1
+value=10f
+footprint=1206
+device="ceramic capacitor"}
+C {gnd.sym} 640 70 0 0 {name=l6 lab=0}
+C {capa.sym} 610 170 0 0 {name=C4
+m=1
+value=10f
+footprint=1206
+device="ceramic capacitor"}
+C {gnd.sym} 610 200 0 0 {name=l7 lab=0}
+C {capa.sym} 660 190 0 0 {name=C5
+m=1
+value=10f
+footprint=1206
+device="ceramic capacitor"}
+C {gnd.sym} 660 220 0 0 {name=l8 lab=0}

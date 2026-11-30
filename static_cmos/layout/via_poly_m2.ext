@@ -1,0 +1,15 @@
+timestamp 1624109287
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use Contact$4 Contact$4_0 1 0 54 0 1 187
+use Contact$2 Contact$2_0 1 0 54 0 1 187
+use Contact Contact_0 1 0 54 0 1 187
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "Contact_0/VSUBS" "Contact$2_0/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "Contact$2_0/VSUBS" "Contact$4_0/VSUBS"
+merge "Contact$4_0/VSUBS" "VSUBS"
+merge "Contact_0/m1_n32_n32#" "Contact$2_0/a_n33_n33#" -80.0451 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1156 -136 -3364 -232 0 0 0 0 0 0 0 0 0 0
+merge "Contact$2_0/a_n33_n33#" "Contact$4_0/li_n17_n17#"

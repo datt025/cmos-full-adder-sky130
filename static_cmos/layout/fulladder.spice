@@ -1,4 +1,4 @@
-** sch_path: /home/dat02/projects/cmos-full-adder-sky130/schematic/fulladder.sch
+** sch_path: /home/dat02/projects/cmos-full-adder-sky130/static_cmos/schematic/fulladder.sch
 .subckt fulladder VDD GND Sum A B Cin Cout
 *.PININFO A:I B:I Cin:I Cout:O Sum:O VDD:I GND:I
 XM1 net1 A net2 GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.84 nf=1

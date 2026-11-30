@@ -1,0 +1,132 @@
+
+No compatibility mode selected!
+
+
+Circuit: * pvt: corner=sf, vdd=1.8, temp=125
+
+Doing analysis at TEMP = 125.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a                                            0
+b                                            0
+cin                                          0
+cout                               5.74327e-08
+xdut.net4                          1.27358e-06
+xdut.net1                                  1.8
+xdut.net2                                  1.8
+xdut.net3                                  1.8
+xdut.net5                                  1.8
+sum                                5.50663e-07
+vcin#branch                        3.42557e-10
+vb#branch                          1.20155e-09
+va#branch                          4.83054e-11
+vdd#branch                        -3.48192e-09
+
+
+No. of Data Rows : 11744
+
+  Measurements for Transient Analysis
+
+iavg                =  -8.918859e-06 from=  0.000000e+00 to=  1.140000e-07
+pavg                =  1.60539e-05
+etot                =   -1.01392e-12 from=  0.00000e+00 to=  1.14000e-07
+d_sum_lh_000_001    =  4.487472e-11 targ=  2.069875e-09 trig=  2.025000e-09
+d_sum_hl_001_000    =  4.822639e-11 targ=  4.073226e-09 trig=  4.025000e-09
+d_sum_lh_000_010    =  1.520617e-10 targ=  6.177062e-09 trig=  6.025000e-09
+d_sum_hl_010_000    =  1.146096e-10 targ=  8.139610e-09 trig=  8.025000e-09
+d_sum_lh_000_100    =  2.214811e-10 targ=  1.424648e-08 trig=  1.402500e-08
+d_sum_hl_100_000    =  1.444162e-10 targ=  1.616942e-08 trig=  1.602500e-08
+d_sum_lh_000_111    =  6.498355e-11 targ=  2.608998e-08 trig=  2.602500e-08
+d_sum_hl_001_011    =  1.268644e-10 targ=  3.415186e-08 trig=  3.402500e-08
+d_sum_lh_011_001    =  1.109846e-10 targ=  3.613598e-08 trig=  3.602500e-08
+d_sum_hl_001_101    =  1.960847e-10 targ=  4.222108e-08 trig=  4.202500e-08
+d_sum_lh_101_001    =  1.408060e-10 targ=  4.416581e-08 trig=  4.402500e-08
+d_sum_hl_001_110    =  5.897352e-11 targ=  4.608397e-08 trig=  4.602500e-08
+d_sum_lh_110_001    =  4.371458e-11 targ=  4.806871e-08 trig=  4.802500e-08
+d_sum_hl_010_011    =  1.087412e-10 targ=  5.413374e-08 trig=  5.402500e-08
+d_sum_lh_011_010    =  1.310883e-10 targ=  5.615609e-08 trig=  5.602500e-08
+d_sum_hl_010_101    =  1.176891e-10 targ=  6.214269e-08 trig=  6.202500e-08
+d_sum_lh_101_010    =  1.317004e-10 targ=  6.415670e-08 trig=  6.402500e-08
+d_sum_hl_010_110    =  1.504166e-10 targ=  6.617542e-08 trig=  6.602500e-08
+d_sum_lh_110_010    =  1.734068e-10 targ=  6.819841e-08 trig=  6.802500e-08
+d_sum_hl_111_011    =  1.491691e-10 targ=  7.217417e-08 trig=  7.202500e-08
+d_sum_lh_011_100    =  1.458413e-10 targ=  7.417084e-08 trig=  7.402500e-08
+d_sum_hl_100_011    =  1.090882e-10 targ=  7.613409e-08 trig=  7.602500e-08
+d_sum_lh_011_111    =  1.482444e-10 targ=  8.617324e-08 trig=  8.602500e-08
+d_sum_hl_100_101    =  1.085031e-10 targ=  9.013350e-08 trig=  9.002500e-08
+d_sum_lh_101_100    =  1.314587e-10 targ=  9.215646e-08 trig=  9.202500e-08
+d_sum_hl_100_110    =  1.720314e-10 targ=  9.419703e-08 trig=  9.402500e-08
+d_sum_lh_110_100    =  2.361464e-10 targ=  9.626115e-08 trig=  9.602500e-08
+d_sum_hl_111_101    =  2.111910e-10 targ=  1.002362e-07 trig=  1.000250e-07
+d_sum_lh_101_111    =  1.697186e-10 targ=  1.061947e-07 trig=  1.060250e-07
+d_sum_hl_111_110    =  4.777203e-11 targ=  1.080728e-07 trig=  1.080250e-07
+d_sum_lh_110_111    =  4.544476e-11 targ=  1.100704e-07 trig=  1.100250e-07
+d_sum_hl_111_000    =  4.519213e-11 targ=  1.120702e-07 trig=  1.120250e-07
+d_cout_lh_000_011   =  1.065317e-10 targ=  1.013153e-08 trig=  1.002500e-08
+d_cout_hl_011_000   =  9.362816e-11 targ=  1.211863e-08 trig=  1.202500e-08
+d_cout_lh_000_101   =  5.786973e-11 targ=  1.808287e-08 trig=  1.802500e-08
+d_cout_hl_101_000   =  9.576677e-11 targ=  2.012077e-08 trig=  2.002500e-08
+d_cout_lh_000_110   =  6.407404e-11 targ=  2.208907e-08 trig=  2.202500e-08
+d_cout_hl_110_000   =  4.613773e-11 targ=  2.407114e-08 trig=  2.402500e-08
+d_cout_lh_000_111   =  6.496384e-11 targ=  2.608996e-08 trig=  2.602500e-08
+d_cout_hl_111_001   =  4.624059e-11 targ=  2.807124e-08 trig=  2.802500e-08
+d_cout_lh_001_011   =  1.094738e-10 targ=  3.413447e-08 trig=  3.402500e-08
+d_cout_hl_011_001   =  1.164806e-10 targ=  3.614148e-08 trig=  3.602500e-08
+d_cout_lh_001_101   =  5.623676e-11 targ=  4.208124e-08 trig=  4.202500e-08
+d_cout_hl_101_001   =  1.463401e-10 targ=  4.417134e-08 trig=  4.402500e-08
+d_cout_lh_001_110   =  6.197621e-11 targ=  4.608698e-08 trig=  4.602500e-08
+d_cout_hl_110_001   =  4.745489e-11 targ=  4.807245e-08 trig=  4.802500e-08
+d_cout_lh_001_111   =  6.269047e-11 targ=  5.008769e-08 trig=  5.002500e-08
+d_cout_hl_111_010   =  4.914606e-11 targ=  5.207415e-08 trig=  5.202500e-08
+d_cout_lh_010_011   =  4.428569e-11 targ=  5.406929e-08 trig=  5.402500e-08
+d_cout_hl_011_010   =  4.845562e-11 targ=  5.607346e-08 trig=  5.602500e-08
+d_cout_lh_010_101   =  5.324342e-11 targ=  6.207824e-08 trig=  6.202500e-08
+d_cout_hl_101_010   =  5.162704e-11 targ=  6.407663e-08 trig=  6.402500e-08
+d_cout_lh_010_110   =  1.463203e-10 targ=  6.617132e-08 trig=  6.602500e-08
+d_cout_hl_110_010   =  4.921733e-11 targ=  6.807422e-08 trig=  6.802500e-08
+d_cout_lh_010_111   =  5.139101e-11 targ=  7.007639e-08 trig=  7.002500e-08
+d_cout_hl_011_100   =  6.217974e-11 targ=  7.408718e-08 trig=  7.402500e-08
+d_cout_lh_100_011   =  4.732512e-11 targ=  7.607233e-08 trig=  7.602500e-08
+d_cout_hl_111_100   =  1.857776e-10 targ=  8.821078e-08 trig=  8.802500e-08
+d_cout_lh_100_101   =  4.400699e-11 targ=  9.006901e-08 trig=  9.002500e-08
+d_cout_hl_101_100   =  4.867644e-11 targ=  9.207368e-08 trig=  9.202500e-08
+d_cout_lh_100_110   =  1.677978e-10 targ=  9.419280e-08 trig=  9.402500e-08
+d_cout_hl_110_100   =  1.792795e-10 targ=  9.620428e-08 trig=  9.602500e-08
+d_cout_lh_100_111   =  4.799293e-11 targ=  9.807299e-08 trig=  9.802500e-08
+d_cout_hl_111_000   =  4.519624e-11 targ=  1.120702e-07 trig=  1.120250e-07
+
+ngspice-36 done
+
+Warning: vcin: no DC value, transient time 0 value used
+Warning: vb: no DC value, transient time 0 value used
+Warning: va: no DC value, transient time 0 value used
+ Reference value :  0.00000e+00
+ Reference value :  4.47500e-09
+ Reference value :  8.01500e-09
+ Reference value :  1.29350e-08
+ Reference value :  1.77150e-08
+ Reference value :  2.15850e-08
+ Reference value :  2.72750e-08
+ Reference value :  3.27950e-08
+ Reference value :  3.74350e-08
+ Reference value :  4.25250e-08
+ Reference value :  4.83250e-08
+ Reference value :  5.40570e-08
+ Reference value :  5.97550e-08
+ Reference value :  6.48650e-08
+ Reference value :  6.96450e-08
+ Reference value :  7.43250e-08
+ Reference value :  7.98750e-08
+ Reference value :  8.49550e-08
+ Reference value :  8.98150e-08
+ Reference value :  9.50950e-08
+ Reference value :  1.00675e-07
+ Reference value :  1.05785e-07
+ Reference value :  1.11175e-07
+Warning - approaching max data size: current size = 1774.059 MB, limit = 1804.777 MB

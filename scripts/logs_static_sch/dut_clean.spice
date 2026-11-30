@@ -1,0 +1,42 @@
+** sch_path: /home/dat02/projects/cmos-full-adder-sky130/static_cmos/schematic/fulladder.sch
+.subckt fulladder VDD GND Sum A B Cin Cout
+*.PININFO A:I B:I Cin:I Cout:O Sum:O VDD:I GND:I
+XM1 net1 A net2 GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.84 nf=1 ad=0.2436 as=0.2436 pd=2.26 ps=2.26 nrd=0.345238095238095 nrs=0.345238095238095 sa=0 sb=0 sd=0 mult=1
+XM2 net1 A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.295 nf=1 ad=0.37555 as=0.37555 pd=3.17 ps=3.17 nrd=0.223938223938224 nrs=0.223938223938224 sa=0 sb=0 sd=0 mult=1
+XM3 net1 B VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.295 nf=1 ad=0.37555 as=0.37555 pd=3.17 ps=3.17 nrd=0.223938223938224 nrs=0.223938223938224 sa=0 sb=0 sd=0 mult=1
+XM4 net2 B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.84 nf=1 ad=0.2436 as=0.2436 pd=2.26 ps=2.26 nrd=0.345238095238095 nrs=0.345238095238095 sa=0 sb=0 sd=0 mult=1
+XM5 net3 A net4 GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.57 nf=1 ad=0.1653 as=0.1653 pd=1.72 ps=1.72 nrd=0.508771929824561 nrs=0.508771929824561 sa=0 sb=0 sd=0 mult=1
+XM6 net3 A VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.88 nf=1 ad=0.2552 as=0.2552 pd=2.34 ps=2.34 nrd=0.329545454545455 nrs=0.329545454545455 sa=0 sb=0 sd=0 mult=1
+XM7 net3 net1 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.88 nf=1 ad=0.2552 as=0.2552 pd=2.34 ps=2.34 nrd=0.329545454545455 nrs=0.329545454545455 sa=0 sb=0 sd=0 mult=1
+XM8 net4 net1 GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.57 nf=1 ad=0.1653 as=0.1653 pd=1.72 ps=1.72 nrd=0.508771929824561 nrs=0.508771929824561 sa=0 sb=0 sd=0 mult=1
+XM9 net5 net1 net6 GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.57 nf=1 ad=0.1653 as=0.1653 pd=1.72 ps=1.72 nrd=0.508771929824561 nrs=0.508771929824561 sa=0 sb=0 sd=0 mult=1
+XM10 net5 net1 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.88 nf=1 ad=0.2552 as=0.2552 pd=2.34 ps=2.34 nrd=0.329545454545455 nrs=0.329545454545455 sa=0 sb=0 sd=0 mult=1
+XM11 net5 B VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=0.88 nf=1 ad=0.2552 as=0.2552 pd=2.34 ps=2.34 nrd=0.329545454545455 nrs=0.329545454545455 sa=0 sb=0 sd=0 mult=1
+XM12 net6 B GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.57 nf=1 ad=0.1653 as=0.1653 pd=1.72 ps=1.72 nrd=0.508771929824561 nrs=0.508771929824561 sa=0 sb=0 sd=0 mult=1
+XM13 net7 net3 net8 GND sky130_fd_pr__nfet_01v8 L=0.15 W=1.165 nf=1 ad=0.33785 as=0.33785 pd=2.91 ps=2.91 nrd=0.248927038626609 nrs=0.248927038626609 sa=0 sb=0 sd=0 mult=1
+XM14 net7 net3 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.795 nf=1 ad=0.52055 as=0.52055 pd=4.17 ps=4.17 nrd=0.161559888579387 nrs=0.161559888579387 sa=0 sb=0 sd=0 mult=1
+XM15 net7 net5 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.795 nf=1 ad=0.52055 as=0.52055 pd=4.17 ps=4.17 nrd=0.161559888579387 nrs=0.161559888579387 sa=0 sb=0 sd=0 mult=1
+XM16 net8 net5 GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1.165 nf=1 ad=0.33785 as=0.33785 pd=2.91 ps=2.91 nrd=0.248927038626609 nrs=0.248927038626609 sa=0 sb=0 sd=0 mult=1
+XM17 net9 net7 net10 GND sky130_fd_pr__nfet_01v8 L=0.15 W=1.19 nf=1 ad=0.3451 as=0.3451 pd=2.96 ps=2.96 nrd=0.243697478991597 nrs=0.243697478991597 sa=0 sb=0 sd=0 mult=1
+XM18 net9 net7 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.83 nf=1 ad=0.5307 as=0.5307 pd=4.24 ps=4.24 nrd=0.158469945355191 nrs=0.158469945355191 sa=0 sb=0 sd=0 mult=1
+XM19 net9 Cin VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.83 nf=1 ad=0.5307 as=0.5307 pd=4.24 ps=4.24 nrd=0.158469945355191 nrs=0.158469945355191 sa=0 sb=0 sd=0 mult=1
+XM20 net10 Cin GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1.19 nf=1 ad=0.3451 as=0.3451 pd=2.96 ps=2.96 nrd=0.243697478991597 nrs=0.243697478991597 sa=0 sb=0 sd=0 mult=1
+XM21 net11 net7 net12 GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.81 nf=1 ad=0.2349 as=0.2349 pd=2.2 ps=2.2 nrd=0.358024691358025 nrs=0.358024691358025 sa=0 sb=0 sd=0 mult=1
+XM22 net11 net7 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.245 nf=1 ad=0.36105 as=0.36105 pd=3.07 ps=3.07 nrd=0.23293172690763 nrs=0.23293172690763 sa=0 sb=0 sd=0 mult=1
+XM23 net11 net9 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.245 nf=1 ad=0.36105 as=0.36105 pd=3.07 ps=3.07 nrd=0.23293172690763 nrs=0.23293172690763 sa=0 sb=0 sd=0 mult=1
+XM24 net12 net9 GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.81 nf=1 ad=0.2349 as=0.2349 pd=2.2 ps=2.2 nrd=0.358024691358025 nrs=0.358024691358025 sa=0 sb=0 sd=0 mult=1
+XM25 net13 net9 net14 GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.81 nf=1 ad=0.2349 as=0.2349 pd=2.2 ps=2.2 nrd=0.358024691358025 nrs=0.358024691358025 sa=0 sb=0 sd=0 mult=1
+XM26 net13 net9 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.245 nf=1 ad=0.36105 as=0.36105 pd=3.07 ps=3.07 nrd=0.23293172690763 nrs=0.23293172690763 sa=0 sb=0 sd=0 mult=1
+XM27 net13 Cin VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.245 nf=1 ad=0.36105 as=0.36105 pd=3.07 ps=3.07 nrd=0.23293172690763 nrs=0.23293172690763 sa=0 sb=0 sd=0 mult=1
+XM28 net14 Cin GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.81 nf=1 ad=0.2349 as=0.2349 pd=2.2 ps=2.2 nrd=0.358024691358025 nrs=0.358024691358025 sa=0 sb=0 sd=0 mult=1
+XM29 Sum net11 net15 GND sky130_fd_pr__nfet_01v8 L=0.15 W=1.645 nf=1 ad=0.47705 as=0.47705 pd=3.87 ps=3.87 nrd=0.17629179331307 nrs=0.17629179331307 sa=0 sb=0 sd=0 mult=1
+XM30 Sum net11 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=2.54 nf=1 ad=0.7366 as=0.7366 pd=5.66 ps=5.66 nrd=0.114173228346457 nrs=0.114173228346457 sa=0 sb=0 sd=0 mult=1
+XM31 Sum net13 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=2.54 nf=1 ad=0.7366 as=0.7366 pd=5.66 ps=5.66 nrd=0.114173228346457 nrs=0.114173228346457 sa=0 sb=0 sd=0 mult=1
+XM32 net15 net13 GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=1.645 nf=1 ad=0.47705 as=0.47705 pd=3.87 ps=3.87 nrd=0.17629179331307 nrs=0.17629179331307 sa=0 sb=0 sd=0 mult=1
+XM33 Cout net9 net16 GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.81 nf=1 ad=0.2349 as=0.2349 pd=2.2 ps=2.2 nrd=0.358024691358025 nrs=0.358024691358025 sa=0 sb=0 sd=0 mult=1
+XM34 Cout net9 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.245 nf=1 ad=0.36105 as=0.36105 pd=3.07 ps=3.07 nrd=0.23293172690763 nrs=0.23293172690763 sa=0 sb=0 sd=0 mult=1
+XM35 Cout net1 VDD VDD sky130_fd_pr__pfet_01v8 L=0.15 W=1.245 nf=1 ad=0.36105 as=0.36105 pd=3.07 ps=3.07 nrd=0.23293172690763 nrs=0.23293172690763 sa=0 sb=0 sd=0 mult=1
+XM36 net16 net1 GND GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.81 nf=1 ad=0.2349 as=0.2349 pd=2.2 ps=2.2 nrd=0.358024691358025 nrs=0.358024691358025 sa=0 sb=0 sd=0 mult=1
+.ends
+.GLOBAL GND
+.GLOBAL VDD

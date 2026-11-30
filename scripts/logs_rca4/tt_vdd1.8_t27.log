@@ -1,0 +1,137 @@
+
+No compatibility mode selected!
+
+
+Circuit: * rca4 cin->cout: corner=tt, vdd=1.8, temp=27
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+cin                                          0
+a0                                           0
+b0                                         1.8
+a1                                           0
+b1                                         1.8
+a2                                           0
+b2                                         1.8
+a3                                           0
+b3                                         1.8
+xdut.net1                           4.3175e-07
+xdut.x1.net4                               1.8
+xdut.x1.net1                       3.96127e-07
+xdut.x1.net2                               1.8
+xdut.x1.net3                       7.05147e-07
+xdut.x1.net5                               1.8
+s0                                         1.8
+xdut.net3                          7.22291e-07
+xdut.x2.net4                               1.8
+xdut.x2.net1                       3.96127e-07
+xdut.x2.net2                               1.8
+xdut.x2.net3                       7.05147e-07
+xdut.x2.net5                               1.8
+s1                                         1.8
+xdut.net2                          8.71623e-07
+xdut.x3.net4                               1.8
+xdut.x3.net1                       3.96127e-07
+xdut.x3.net2                               1.8
+xdut.x3.net3                       7.05147e-07
+xdut.x3.net5                               1.8
+s2                                         1.8
+cout                               8.79746e-07
+xdut.x4.net4                               1.8
+xdut.x4.net1                       3.96127e-07
+xdut.x4.net2                               1.8
+xdut.x4.net3                       7.05147e-07
+xdut.x4.net5                               1.8
+s3                                         1.8
+vb3#branch                        -2.99452e-10
+va3#branch                         2.53493e-12
+vb2#branch                        -2.99452e-10
+va2#branch                         2.53493e-12
+vb1#branch                        -2.99444e-10
+va1#branch                         2.53493e-12
+vb0#branch                        -2.99452e-10
+va0#branch                         2.53493e-12
+vcin#branch                        3.01521e-10
+vdd#branch                        -3.35947e-09
+
+
+No. of Data Rows : 6687
+
+  Measurements for Transient Analysis
+
+d_cincout_lh_0000_1111=  3.465985e-10 targ=  3.715985e-10 trig=  2.500000e-11
+d_cincout_hl_0000_1111=  3.427737e-10 targ=  2.417774e-09 trig=  2.075000e-09
+d_cincout_lh_0001_1110=  3.464102e-10 targ=  4.371410e-09 trig=  4.025000e-09
+d_cincout_hl_0001_1110=  3.430278e-10 targ=  6.418028e-09 trig=  6.075000e-09
+d_cincout_lh_0010_1101=  3.463045e-10 targ=  8.371305e-09 trig=  8.025000e-09
+d_cincout_hl_0010_1101=  3.427235e-10 targ=  1.041772e-08 trig=  1.007500e-08
+d_cincout_lh_0011_1100=  3.461227e-10 targ=  1.237112e-08 trig=  1.202500e-08
+d_cincout_hl_0011_1100=  3.429775e-10 targ=  1.441798e-08 trig=  1.407500e-08
+d_cincout_lh_0100_1011=  3.463318e-10 targ=  1.637133e-08 trig=  1.602500e-08
+d_cincout_hl_0100_1011=  3.427017e-10 targ=  1.841770e-08 trig=  1.807500e-08
+d_cincout_lh_0101_1010=  3.461505e-10 targ=  2.037115e-08 trig=  2.002500e-08
+d_cincout_hl_0101_1010=  3.429560e-10 targ=  2.241796e-08 trig=  2.207500e-08
+d_cincout_lh_0110_1001=  3.460443e-10 targ=  2.437104e-08 trig=  2.402500e-08
+d_cincout_hl_0110_1001=  3.426521e-10 targ=  2.641765e-08 trig=  2.607500e-08
+d_cincout_lh_0111_1000=  3.458624e-10 targ=  2.837086e-08 trig=  2.802500e-08
+d_cincout_hl_0111_1000=  3.429063e-10 targ=  3.041791e-08 trig=  3.007500e-08
+d_cincout_lh_1000_0111=  3.463121e-10 targ=  3.237131e-08 trig=  3.202500e-08
+d_cincout_hl_1000_0111=  3.428384e-10 targ=  3.441784e-08 trig=  3.407500e-08
+d_cincout_lh_1001_0110=  3.461313e-10 targ=  3.637113e-08 trig=  3.602500e-08
+d_cincout_hl_1001_0110=  3.430925e-10 targ=  3.841809e-08 trig=  3.807500e-08
+d_cincout_lh_1010_0101=  3.460256e-10 targ=  4.037103e-08 trig=  4.002500e-08
+d_cincout_hl_1010_0101=  3.427883e-10 targ=  4.241779e-08 trig=  4.207500e-08
+d_cincout_lh_1011_0100=  3.458438e-10 targ=  4.437084e-08 trig=  4.402500e-08
+d_cincout_hl_1011_0100=  3.430424e-10 targ=  4.641804e-08 trig=  4.607500e-08
+d_cincout_lh_1100_0011=  3.460527e-10 targ=  4.837105e-08 trig=  4.802500e-08
+d_cincout_hl_1100_0011=  3.427671e-10 targ=  5.041777e-08 trig=  5.007500e-08
+d_cincout_lh_1101_0010=  3.458715e-10 targ=  5.237087e-08 trig=  5.202500e-08
+d_cincout_hl_1101_0010=  3.430215e-10 targ=  5.441802e-08 trig=  5.407500e-08
+d_cincout_lh_1110_0001=  3.457653e-10 targ=  5.637077e-08 trig=  5.602500e-08
+d_cincout_hl_1110_0001=  3.427177e-10 targ=  5.841772e-08 trig=  5.807500e-08
+d_cincout_lh_1111_0000=  3.455835e-10 targ=  6.037058e-08 trig=  6.002500e-08
+d_cincout_hl_1111_0000=  3.429720e-10 targ=  6.241797e-08 trig=  6.207500e-08
+
+ngspice-36 done
+
+Warning: vb3: no DC value, transient time 0 value used
+Warning: va3: no DC value, transient time 0 value used
+Warning: vb2: no DC value, transient time 0 value used
+Warning: va2: no DC value, transient time 0 value used
+Warning: vb1: no DC value, transient time 0 value used
+Warning: va1: no DC value, transient time 0 value used
+Warning: vb0: no DC value, transient time 0 value used
+Warning: va0: no DC value, transient time 0 value used
+Warning: vcin: no DC value, transient time 0 value used
+ Reference value :  0.00000e+00
+ Reference value :  2.35500e-09
+ Reference value :  4.66500e-09
+ Reference value :  7.24500e-09
+ Reference value :  1.00950e-08
+ Reference value :  1.27450e-08
+ Reference value :  1.55850e-08
+ Reference value :  1.82050e-08
+ Reference value :  2.10950e-08
+ Reference value :  2.38850e-08
+ Reference value :  2.69150e-08
+ Reference value :  2.99950e-08
+ Reference value :  3.25850e-08
+ Reference value :  3.58450e-08
+ Reference value :  3.85650e-08
+ Reference value :  4.11550e-08
+ Reference value :  4.40150e-08
+ Reference value :  4.68850e-08
+ Reference value :  4.98650e-08
+ Reference value :  5.22250e-08
+ Reference value :  5.50070e-08
+ Reference value :  5.77950e-08
+ Reference value :  6.02950e-08
+ Reference value :  6.39250e-08
+Warning - approaching max data size: current size = 1776.969 MB, limit = 1833.977 MB

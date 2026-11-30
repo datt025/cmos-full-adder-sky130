@@ -1,0 +1,1262 @@
+
+Subcircuit summary:
+Circuit 1: fulladder_4bit                  |Circuit 2: fulladder_4bit                  
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (72)               |(no matching element)                      
+sky130_fd_pr__nfet_01v8 (72)               |(no matching element)                      
+(no matching element)                      |fulladder (4)                              
+Number of devices: 144 **Mismatch**        |Number of devices: 4 **Mismatch**          
+Number of nets: 80 **Mismatch**            |Number of nets: 19 **Mismatch**            
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: fulladder_4bit                  |Circuit 2: fulladder_4bit                  
+
+---------------------------------------------------------------------------------------
+Net: VDD                                   |Net: VDD                                   
+  sky130_fd_pr__pfet_01v8/(1|3) = 72       |  fulladder/1 = 4                          
+  sky130_fd_pr__pfet_01v8/4 = 72           |                                           
+                                           |                                           
+Net: GND                                   |Net: GND                                   
+  sky130_fd_pr__pfet_01v8/(1|3) = 6        |  fulladder/2 = 4                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 39       |                                           
+  sky130_fd_pr__nfet_01v8/4 = 72           |                                           
+  sky130_fd_pr__nfet_01v8/2 = 9            |                                           
+  sky130_fd_pr__pfet_01v8/2 = 9            |                                           
+                                           |                                           
+Net: a_5919_n774#                          |Net: net1                                  
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |  fulladder/7 = 1                          
+                                           |  fulladder/6 = 1                          
+                                           |                                           
+Net: a_3726_n720#                          |Net: net2                                  
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |  fulladder/7 = 1                          
+                                           |  fulladder/6 = 1                          
+                                           |                                           
+Net: a_11023_n935#                         |Net: net3                                  
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |  fulladder/7 = 1                          
+                                           |  fulladder/6 = 1                          
+                                           |                                           
+Net: Sum0                                  |Net: Sum0                                  
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |  fulladder/3 = 1                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: Sum1                                  |Net: Sum1                                  
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |  fulladder/3 = 1                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: Sum2                                  |Net: Sum2                                  
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |  fulladder/3 = 1                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: Sum3                                  |Net: Sum3                                  
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |  fulladder/3 = 1                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: A0                                    |Net: A0                                    
+  sky130_fd_pr__nfet_01v8/2 = 2            |  fulladder/4 = 1                          
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+                                           |                                           
+Net: A1                                    |Net: A1                                    
+  sky130_fd_pr__pfet_01v8/2 = 2            |  fulladder/4 = 1                          
+  sky130_fd_pr__nfet_01v8/2 = 2            |                                           
+                                           |                                           
+Net: A2                                    |Net: A2                                    
+  sky130_fd_pr__nfet_01v8/2 = 2            |  fulladder/4 = 1                          
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+                                           |                                           
+Net: A3                                    |Net: A3                                    
+  sky130_fd_pr__nfet_01v8/2 = 2            |  fulladder/4 = 1                          
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+                                           |                                           
+Net: B0                                    |Net: B0                                    
+  sky130_fd_pr__pfet_01v8/2 = 2            |  fulladder/5 = 1                          
+  sky130_fd_pr__nfet_01v8/2 = 2            |                                           
+                                           |                                           
+Net: B1                                    |Net: B1                                    
+  sky130_fd_pr__nfet_01v8/2 = 2            |  fulladder/5 = 1                          
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+                                           |                                           
+Net: B2                                    |Net: B2                                    
+  sky130_fd_pr__pfet_01v8/2 = 2            |  fulladder/5 = 1                          
+  sky130_fd_pr__nfet_01v8/2 = 2            |                                           
+                                           |                                           
+Net: B3                                    |Net: B3                                    
+  sky130_fd_pr__nfet_01v8/2 = 2            |  fulladder/5 = 1                          
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+                                           |                                           
+Net: Cin                                   |Net: Cin                                   
+  sky130_fd_pr__pfet_01v8/2 = 2            |  fulladder/6 = 1                          
+  sky130_fd_pr__nfet_01v8/2 = 2            |                                           
+                                           |                                           
+Net: Cout                                  |Net: Cout                                  
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |  fulladder/7 = 1                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_1127_n839#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_1531_n844#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_7529_n768#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_859_n720#                           |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_7929_n768#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_4398_n844#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_3994_n839#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_2199_n768#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_6187_n720#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_10128_n844#                         |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_1799_n768#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_5693_n768#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_2426_n935#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_3056_n774#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_457_n720#                           |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_11423_n768#                         |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_6589_n720#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_189_n774#                           |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_7261_n844#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_6857_n839#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_3324_n720#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_4666_n768#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_9054_n720#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_5293_n935#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_8156_n935#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_10796_n768#                         |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_2826_n768#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_5066_n768#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_8433_n768#                          |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__nfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: a_2703_n768#                          |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: a_9724_n67#                           |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_1127_n67#                           |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__nfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: a_6857_n67#                           |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__nfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: a_5570_n768#                          |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 2            |                                           
+                                           |                                           
+Net: a_3994_n67#                           |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 2            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_10001_n844#                         |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 3            |                                           
+  sky130_fd_pr__nfet_01v8/2 = 3            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: a_106_n774#                           |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 3            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 3            |                                           
+                                           |                                           
+Net: a_7134_n844#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/2 = 3            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 3            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: a_1404_n844#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 3            |                                           
+  sky130_fd_pr__nfet_01v8/2 = 3            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_4271_n844#                          |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 3            |                                           
+  sky130_fd_pr__nfet_01v8/2 = 3            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: a_4983_n768#                          |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: a_10396_n67#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_3601_n720#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_457_n67#                            |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_6464_n720#                          |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_9331_n720#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_1799_n67#                           |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_3324_n67#                           |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_9054_n67#                           |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: a_734_n720#                           |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_7846_n768#                          |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_10713_n768#                         |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+                                           |                                           
+Net: a_2116_n768#                          |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_6187_n67#                           |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_7529_n67#                           |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_4666_n67#                           |(no matching net)                          
+  sky130_fd_pr__pfet_01v8/2 = 1            |                                           
+  sky130_fd_pr__pfet_01v8/(1|3) = 2        |                                           
+  sky130_fd_pr__nfet_01v8/(1|3) = 1        |                                           
+  sky130_fd_pr__nfet_01v8/2 = 1            |                                           
+                                           |                                           
+Net: a_10396_n768#                         |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_9456_n720#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_8556_n768#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_9724_n839#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+                                           |                                           
+Net: a_8786_n774#                          |(no matching net)                          
+  sky130_fd_pr__nfet_01v8/(1|3) = 2        |                                           
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: fulladder_4bit                  |Circuit 2: fulladder_4bit                  
+
+---------------------------------------------------------------------------------------
+Instance: sky130_fd_pr__pfet_01v8:0        |Instance: fulladder:1                      
+  (1,3) = (144,135)                        |  1 = 4                                    
+  2 = 4                                    |  2 = 4                                    
+  4 = 144                                  |  3 = 1                                    
+                                           |  4 = 1                                    
+                                           |  5 = 1                                    
+                                           |  6 = 1                                    
+                                           |  7 = 2                                    
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:2        |Instance: fulladder:2                      
+  (1,3) = (144,9)                          |  1 = 4                                    
+  2 = 7                                    |  2 = 4                                    
+  4 = 144                                  |  3 = 1                                    
+                                           |  4 = 1                                    
+                                           |  5 = 1                                    
+                                           |  6 = 2                                    
+                                           |  7 = 2                                    
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:3        |Instance: fulladder:3                      
+  (1,3) = (144,5)                          |  1 = 4                                    
+  2 = 7                                    |  2 = 4                                    
+  4 = 144                                  |  3 = 1                                    
+                                           |  4 = 1                                    
+                                           |  5 = 1                                    
+                                           |  6 = 2                                    
+                                           |  7 = 2                                    
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:6        |Instance: fulladder:4                      
+  (1,3) = (144,9)                          |  1 = 4                                    
+  2 = 4                                    |  2 = 4                                    
+  4 = 144                                  |  3 = 1                                    
+                                           |  4 = 1                                    
+                                           |  5 = 1                                    
+                                           |  6 = 2                                    
+                                           |  7 = 1                                    
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:7        |(no matching instance)                     
+  (1,3) = (144,135)                        |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:8        |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:10       |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:14       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:15       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:16       |(no matching instance)                     
+  (1,3) = (144,135)                        |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:17       |(no matching instance)                     
+  (1,3) = (144,135)                        |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:20       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:22       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:23       |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 135                                  |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:26       |(no matching instance)                     
+  (1,3) = (144,3)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:27       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 135                                  |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:28       |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:29       |(no matching instance)                     
+  (1,3) = (144,9)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:33       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:35       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 135                                  |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:36       |(no matching instance)                     
+  (1,3) = (144,3)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:37       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:38       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:40       |(no matching instance)                     
+  (1,3) = (144,9)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:44       |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 135                                  |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:47       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:48       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 135                                  |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:49       |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:50       |(no matching instance)                     
+  (1,3) = (144,3)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:54       |(no matching instance)                     
+  (1,3) = (144,9)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:55       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:56       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 135                                  |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:57       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:60       |(no matching instance)                     
+  (1,3) = (144,3)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:61       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 135                                  |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:66       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:68       |(no matching instance)                     
+  (1,3) = (144,9)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:69       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:70       |(no matching instance)                     
+  (1,3) = (144,3)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:76       |(no matching instance)                     
+  (1,3) = (144,9)                          |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:77       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:78       |(no matching instance)                     
+  (1,3) = (144,3)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:79       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:80       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 135                                  |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:82       |(no matching instance)                     
+  (1,3) = (144,3)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:85       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:87       |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:88       |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:90       |(no matching instance)                     
+  (1,3) = (144,9)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:95       |(no matching instance)                     
+  (1,3) = (144,3)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:100      |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:101      |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:103      |(no matching instance)                     
+  (1,3) = (144,3)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:105      |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:106      |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:109      |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:110      |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:113      |(no matching instance)                     
+  (1,3) = (144,3)                          |                                           
+  2 = 135                                  |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:118      |(no matching instance)                     
+  (1,3) = (144,9)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:119      |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:121      |(no matching instance)                     
+  (1,3) = (144,9)                          |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:122      |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:123      |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:124      |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:128      |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 9                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:130      |(no matching instance)                     
+  (1,3) = (144,135)                        |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:133      |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 7                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:134      |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:136      |(no matching instance)                     
+  (1,3) = (144,135)                        |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:137      |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:139      |(no matching instance)                     
+  (1,3) = (144,5)                          |                                           
+  2 = 4                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__pfet_01v8:141      |(no matching instance)                     
+  (1,3) = (144,7)                          |                                           
+  2 = 5                                    |                                           
+  4 = 144                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:1        |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:4        |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:5        |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 135                                  |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:9        |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:11       |(no matching instance)                     
+  (1,3) = (3,2)                            |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:12       |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 135                                  |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:13       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:18       |(no matching instance)                     
+  (1,3) = (7,2)                            |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:19       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:21       |(no matching instance)                     
+  (1,3) = (9,2)                            |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:24       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:25       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:30       |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:31       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:32       |(no matching instance)                     
+  (1,3) = (7,2)                            |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:34       |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:39       |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:41       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:42       |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:43       |(no matching instance)                     
+  (1,3) = (7,2)                            |                                           
+  2 = 135                                  |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:45       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:46       |(no matching instance)                     
+  (1,3) = (3,2)                            |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:51       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:52       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:53       |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:58       |(no matching instance)                     
+  (1,3) = (3,2)                            |                                           
+  2 = 135                                  |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:59       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:62       |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 135                                  |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:63       |(no matching instance)                     
+  (1,3) = (9,2)                            |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:64       |(no matching instance)                     
+  (1,3) = (9,2)                            |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:65       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:67       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:71       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:72       |(no matching instance)                     
+  (1,3) = (7,2)                            |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:73       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 135                                  |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:74       |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:75       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:81       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 135                                  |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:83       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:84       |(no matching instance)                     
+  (1,3) = (7,2)                            |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:86       |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:89       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:91       |(no matching instance)                     
+  (1,3) = (3,2)                            |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:92       |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:93       |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:94       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:96       |(no matching instance)                     
+  (1,3) = (7,2)                            |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:97       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:98       |(no matching instance)                     
+  (1,3) = (7,2)                            |                                           
+  2 = 135                                  |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:99       |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:102      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:104      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:107      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:108      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:111      |(no matching instance)                     
+  (1,3) = (9,2)                            |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:112      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:114      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:115      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:116      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:117      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:120      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:125      |(no matching instance)                     
+  (1,3) = (9,2)                            |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:126      |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:127      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:129      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 135                                  |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:131      |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 4                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:132      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:135      |(no matching instance)                     
+  (1,3) = (5,2)                            |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:138      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:140      |(no matching instance)                     
+  (1,3) = (3,2)                            |                                           
+  2 = 5                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:142      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 9                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+                                           |                                           
+Instance: sky130_fd_pr__nfet_01v8:143      |(no matching instance)                     
+  (1,3) = (135,2)                          |                                           
+  2 = 7                                    |                                           
+  4 = 135                                  |                                           
+                                           |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+
+Subcircuit pins:
+Circuit 1: fulladder_4bit                  |Circuit 2: fulladder_4bit                  
+-------------------------------------------|-------------------------------------------
+GND                                        |VDD **Mismatch**                           
+A1                                         |GND **Mismatch**                           
+A2                                         |(no pin, node is net1)                     
+B0                                         |(no pin, node is net2)                     
+B2                                         |(no pin, node is net3)                     
+B3                                         |Sum0 **Mismatch**                          
+Cin                                        |Sum1 **Mismatch**                          
+B1                                         |Sum2 **Mismatch**                          
+A0                                         |Sum3 **Mismatch**                          
+A3                                         |A0 **Mismatch**                            
+VDD                                        |A1 **Mismatch**                            
+Cell pin lists are equivalent.
+Device classes fulladder_4bit and fulladder_4bit are equivalent.
+
+Final result: Netlists do not match.
+Port matching may fail to disambiguate symmetries.

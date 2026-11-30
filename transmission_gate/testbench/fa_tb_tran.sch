@@ -49,10 +49,11 @@ C {opin.sym} 1030 -600 0 0 {name=p5 lab=Sum}
 C {opin.sym} 980 -580 0 0 {name=p6 lab=Cout}
 C {code_shown.sym} 1120 -600 0 0 {name=sim only_toplevel=false value="
 .lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
-.tran 10p 20n
+.include  /home/dat02/projects/cmos-full-adder-sky130/transmission_gate/layout/fulladder_pex.spice
 .control
-run
-plot v(cin), v(a)-2, v(b)-4, v(sum)-6, v(cout)-8
+tran 10p 20n
+save v(cin) v(a) v(b) v(sum) v(cout)
+write fulladder_tg.raw
 .endc
 "}
 C {/home/dat02/projects/cmos-full-adder-sky130/transmission_gate/schematic/fulladder.sym} 750 -560 0 0 {name=x1}
